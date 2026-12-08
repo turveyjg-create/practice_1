@@ -106,7 +106,7 @@ h1, h2, h3 {
   background: var(--ink);
 }
 
-.hero-photo {
+.hero-video {
   position: absolute;
   inset: 0;
   width: 100%;
