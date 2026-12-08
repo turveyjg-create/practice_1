@@ -107,12 +107,12 @@ h1, h2, h3 {
 }
 
 .hero-video {
-  position: absolute;
+  position: relative;
   z-index: 0;
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: fill;
 }
 
 .hero::after {
