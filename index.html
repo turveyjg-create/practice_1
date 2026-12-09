@@ -12,6 +12,12 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div id="preloader" class="preloader" role="status" aria-label="Loading Porchlight">
+    <video class="preloader-video" muted playsinline preload="auto" aria-hidden="true">
+      <source src="glass-slab-logo-1920x1080-60fps.mp4" type="video/mp4">
+    </video>
+  </div>
+
   <header class="site-header">
     <a class="logo" href="#top">Porchlight</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
@@ -202,6 +208,23 @@
   </footer>
 
   <script>
+    document.body.classList.add("preloader-active");
+    const preloader = document.querySelector("#preloader");
+    const preloaderVideo = preloader.querySelector("video");
+
+    const hidePreloader = () => {
+      if (preloader.classList.contains("is-hidden")) return;
+      preloader.classList.add("is-hidden");
+      document.body.classList.remove("preloader-active");
+      preloader.addEventListener("transitionend", () => preloader.remove(), { once: true });
+    };
+
+    preloaderVideo.addEventListener("ended", hidePreloader);
+    preloaderVideo.addEventListener("error", hidePreloader);
+    preloaderVideo.play().catch(hidePreloader);
+
+    window.setTimeout(hidePreloader, 8000);
+
     const toggle = document.querySelector(".menu-toggle");
     const nav = document.querySelector(".site-nav");
     toggle.addEventListener("click", () => {
