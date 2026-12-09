@@ -79,6 +79,8 @@ h1, h2, h3 {
   top: 0;
   right: 0;
   left: 0;
+  height: 4.25rem;
+  margin-bottom: -4.25rem;
   z-index: 10;
   display: flex;
   align-items: center;
@@ -169,7 +171,7 @@ h1, h2, h3 {
   grid-column: 1 / -1;
   max-width: 46rem;
   font-size: clamp(2.7rem, 6vw, 5.2rem);
-  margin-bottom: 1rem;
+  margin-bottom: 2rem;
 }
 
 .hero .eyebrow { color: #f0c7b4; }
@@ -197,12 +199,14 @@ h1, h2, h3 {
   font: inherit;
   font-weight: 600;
   padding: 0.85rem 1.2rem;
-  border-radius: 500px;
+  border-radius: 50px;
   cursor: pointer;
 }
 
-.button:hover { background: var(--cream);
-color: (var(--ink))}
+.button:hover {
+  background: var(--cream);
+  color: var(--ink);
+}
 
 .text-link {
   color: var(--ink);
