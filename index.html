@@ -11,9 +11,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,620&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="preloader-active">
   <div id="preloader" class="preloader" role="status" aria-label="Loading Porchlight">
-    <video class="preloader-video" muted playsinline preload="auto" aria-hidden="true">
+    <video class="preloader-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
       <source src="glass-slab-logo-1920x1080-60fps.mp4" type="video/mp4">
     </video>
   </div>
@@ -208,9 +208,7 @@
   </footer>
 
   <script>
-    document.body.classList.add("preloader-active");
     const preloader = document.querySelector("#preloader");
-    const preloaderVideo = preloader.querySelector("video");
 
     const hidePreloader = () => {
       if (preloader.classList.contains("is-hidden")) return;
@@ -218,10 +216,6 @@
       document.body.classList.remove("preloader-active");
       preloader.addEventListener("transitionend", () => preloader.remove(), { once: true });
     };
-
-    preloaderVideo.addEventListener("ended", hidePreloader);
-    preloaderVideo.addEventListener("error", hidePreloader);
-    preloaderVideo.play().catch(hidePreloader);
 
     window.setTimeout(hidePreloader, 8000);
 
