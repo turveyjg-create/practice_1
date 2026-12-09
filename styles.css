@@ -31,7 +31,7 @@ body {
   inset: 0;
   display: grid;
   place-items: center;
-  background: var(--ink);
+  background: #000;
   opacity: 1;
   visibility: visible;
   transition: opacity 700ms ease, visibility 700ms ease;
