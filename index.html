@@ -8,7 +8,13 @@
     <title>Aurora — Human innovation powered by AI</title>
     <link rel="stylesheet" href="STYLES.CSS">
   </head>
-  <body>
+  <body class="preloader-active">
+    <div class="preloader" aria-hidden="true">
+      <video class="preloader-video" autoplay muted playsinline preload="auto">
+        <source src="glass-slab-logo-1920x1080-60fps.mp4" type="video/mp4">
+      </video>
+    </div>
+
     <header class="site-header">
       <a class="wordmark" href="#home" aria-label="Aurora home">
         <span class="wordmark-mark" aria-hidden="true"></span>
@@ -51,5 +57,19 @@
         </div>
       </section>
     </main>
+    <script>
+      const preloader = document.querySelector(".preloader");
+
+      preloader.addEventListener("transitionend", (event) => {
+        if (event.target !== preloader || event.propertyName !== "opacity") return;
+
+        document.body.classList.remove("preloader-active");
+        preloader.remove();
+      });
+
+      window.setTimeout(() => {
+        preloader.classList.add("is-hidden");
+      }, 2000);
+    </script>
   </body>
 </html>
