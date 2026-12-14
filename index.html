@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#111014">
     <meta name="description" content="Human innovation powered by AI.">
-    <title>Aurora — Human innovation powered by AI</title>
+    <title>The HumanAIco — Human innovation powered by AI</title>
     <link rel="stylesheet" href="STYLES.CSS">
   </head>
   <body class="preloader-active">
@@ -16,9 +16,9 @@
     </div>
 
     <header class="site-header">
-      <a class="wordmark" href="#home" aria-label="Aurora home">
+      <a class="wordmark" href="#home" aria-label="The HumanAIco home">
         <span class="wordmark-mark" aria-hidden="true"></span>
-        <span>AURORA</span>
+        <span>THE HUMANAICO</span>
       </a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="#field">Explore</a>
@@ -59,11 +59,17 @@
     </main>
     <script>
       const preloader = document.querySelector(".preloader");
+      const preloaderVideo = preloader.querySelector("video");
+
+      preloaderVideo.play().catch((error) => {
+        console.error("Preloader video playback failed:", error);
+      });
 
       preloader.addEventListener("transitionend", (event) => {
         if (event.target !== preloader || event.propertyName !== "opacity") return;
 
         document.body.classList.remove("preloader-active");
+        document.body.classList.add("page-loaded");
         preloader.remove();
       });
 
