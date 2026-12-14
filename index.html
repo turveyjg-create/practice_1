@@ -1,256 +1,55 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta name="google-site-verification" content="sANHWd1D-IWglMhEwyCp4f3uw0Ha_HSN6ly6bcR-Dow" />
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Porchlight — Marketing for small restaurants and cafes</title>
-  <meta name="description" content="Porchlight helps independent restaurants, cafes, inns, and small hotels get found, get booked, and bring guests back.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,620&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body class="preloader-active">
-  <div id="preloader" class="preloader" role="status" aria-label="Loading Porchlight">
-    <video class="preloader-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
-      <source src="glass-slab-logo-1920x1080-60fps.mp4" type="video/mp4">
-    </video>
-  </div>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111014">
+    <meta name="description" content="Human innovation powered by AI.">
+    <title>Aurora — Human innovation powered by AI</title>
+    <link rel="stylesheet" href="STYLES.CSS">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Aurora home">
+        <span class="wordmark-mark" aria-hidden="true"></span>
+        <span>AURORA</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#field">Explore</a>
+        <a class="nav-index" href="#home">01 <span aria-hidden="true">/</span> 02</a>
+      </nav>
+    </header>
 
-  <header class="site-header">
-    <a class="logo" href="#top">Porchlight</a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav id="site-nav" class="site-nav">
-      <a href="#who">Who we help</a>
-      <a href="#services">Services</a>
-      <a href="#approach">Approach</a>
-      <a href="#results">Results</a>
-      <a class="nav-cta" href="#contact">Book a call</a>
-    </nav>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <video class="hero-video" autoplay muted loop playsinline aria-label="A preview of the Porchlight hospitality experience">
-        <source src="1208.mp4" type="video/mp4">
-      </video>
-      <div class="hero-copy">
-        <h1>You focus on your guests, we'll focus on everything else</h1>
-        <p class="lede">We work with independent restaurants, cafes, and small hotels. We help nearby guests find you, trust you, and become your much loved regulars.</p>
-        <div class="hero-actions">
-          <a class="button" href="#services">See what we do</a>
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-heading">
+          <span class="orbit orbit-one" aria-hidden="true"></span>
+          <span class="orbit orbit-two" aria-hidden="true"></span>
+          <div class="hero-copy">
+            <h1 id="hero-title">Human innovation<br><span>powered by AI</span></h1>
+            <h2>"A computer can never be held accountable. Therefore, a computer must not make a managment decision"<br><span>-IBM training manual, 1979 </span></h2>
+          </div>
+          <span class="hero-cross" aria-hidden="true">+</span>
         </div>
-      </div>
-    </section>
 
-    <section class="strip" aria-label="What we focus on">
-      <p>Local search</p>
-      <p>Reviews</p>
-      <p>Direct bookings</p>
-      <p>guest retention</p>
-    </section>
+        <div class="image-grid">
+          <figure class="image-panel network-panel">
+            <img src="images/aurora_ss1.jpg" alt="People connect a luminous web of ideas against a vivid violet and coral sky">
+            <span class="panel-corner" aria-hidden="true"></span>
+          </figure>
 
-    <section id="who" class="section">
-      <div class="section-head">
-        <p class="eyebrow">Who we help</p>
-        <h2>Built for places that still have an owner on the floor.</h2>
-        <p>We do not run national hotel campaigns. We work with operators who know their regulars by name and need marketing that fits a small team.</p>
-      </div>
-      <div class="place-grid">
-        <article class="place-card">
-          <img src="images/plate.jpg" alt="A seasonal plate at the pass in a small restaurant kitchen">
-          <div>
-            <h3>Restaurants</h3>
-            <p>Weeknight covers, private dining, and a Google profile that matches what the room actually feels like.</p>
-          </div>
-        </article>
-        <article class="place-card">
-          <img src="images/cafe.jpg" alt="Morning light on a neighborhood cafe counter with pastries and an espresso machine">
-          <div>
-            <h3>Cafes</h3>
-            <p>Neighborhood search, a simple loyalty rhythm, and photos that make the morning rush look worth crossing the street for.</p>
-          </div>
-        </article>
-        <article class="place-card">
-          <img src="images/inn.jpg" alt="A small inn with a porch in warm evening light">
-          <div>
-            <h3>Inns and small hotels</h3>
-            <p>Fewer empty midweek rooms, clearer direct-booking paths, and a story guests remember after they check out.</p>
-          </div>
-        </article>
-      </div>
-    </section>
+          <figure class="image-panel brain-panel" id="field">
+            <img src="images/aurora_ss2.jpg" alt="A glowing sculptural brain suspended above a small team">
+            <span class="brain-cross" aria-hidden="true">+</span>
+          </figure>
+        </div>
 
-    <section id="services" class="section section-alt">
-      <div class="section-head">
-        <p class="eyebrow">Services</p>
-        <h2>The work that actually moves a small house.</h2>
-      </div>
-      <div class="service-layout">
-        <img class="service-photo" src="images/lobby.jpg" alt="A quiet boutique hotel lobby with a reception desk and linen chairs">
-        <ul class="service-list">
-          <li>
-            <h3>Local search</h3>
-            <p>Show up when someone nearby looks for dinner, a room, or coffee — on Google and on the map.</p>
-          </li>
-          <li>
-            <h3>Google Business Profile</h3>
-            <p>Hours, photos, menus, and posts kept current so the listing looks like the place, not a leftover from 2019.</p>
-          </li>
-          <li>
-            <h3>Reviews</h3>
-            <p>A calm way to ask happy guests for reviews, and replies that sound like your front desk.</p>
-          </li>
-          <li>
-            <h3>Social that shows the work</h3>
-            <p>Short, regular posts of the plate, the room, and the porch. No trend-chasing your team will abandon.</p>
-          </li>
-          <li>
-            <h3>Email for slow nights</h3>
-            <p>A short list of past guests you can write to when Tuesday is quiet or a new menu lands.</p>
-          </li>
-          <li>
-            <h3>A page that books</h3>
-            <p>One clear site: what you offer, when you are open, and how to reserve without a scavenger hunt.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="approach" class="section">
-      <div class="section-head">
-        <p class="eyebrow">Approach</p>
-        <h2>Three months, then a rhythm you can keep.</h2>
-      </div>
-      <ol class="steps">
-        <li>
-          <span>01</span>
-          <h3>Walk the floor</h3>
-          <p>We learn the room, the regulars, the slow shifts, and what you refuse to sound like. No generic brand workshop.</p>
-        </li>
-        <li>
-          <span>02</span>
-          <h3>Fix what guests see first</h3>
-          <p>Search, reviews, photos, and the booking path. The unglamorous layer that decides whether someone calls.</p>
-        </li>
-        <li>
-          <span>03</span>
-          <h3>Hand you a weekly habit</h3>
-          <p>A short plan your manager can run: what to post, who to email, which reviews to answer.</p>
-        </li>
-      </ol>
-    </section>
-
-    <section id="results" class="section section-alt">
-      <div class="fan-gallery" aria-label="A selection of spaces and moments">
-        <figure class="fan-card fan-card--1">
-          <img src="images/inn.jpg" alt="A small inn with a porch in warm evening light">
-          <figcaption>Stay</figcaption>
-        </figure>
-        <figure class="fan-card fan-card--2">
-          <img src="images/cafe.jpg" alt="Morning light on a neighborhood cafe counter">
-          <figcaption>Cafe</figcaption>
-        </figure>
-        <figure class="fan-card fan-card--3">
-          <img src="images/hero-dining.jpg" alt="A welcoming dining room ready for service">
-          <figcaption>Gather</figcaption>
-        </figure>
-        <figure class="fan-card fan-card--4">
-          <img src="images/lobby.jpg" alt="A quiet boutique hotel lobby">
-          <figcaption>Unwind</figcaption>
-        </figure>
-        <figure class="fan-card fan-card--5">
-          <img src="images/room.jpg" alt="A sunlit guest room with white linen">
-          <figcaption>Rest</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact">
-      <div>
-        <p class="eyebrow">Start</p>
-        <h2>Tell us about the place.</h2>
-        <p>A 30-minute call. We will say plainly whether we are a fit, and what we would do in the first month.</p>
-      </div>
-      <form id="inquiry" class="form" novalidate>
-        <label>
-          Name
-          <input type="text" name="name" required autocomplete="name">
-        </label>
-        <label>
-          Work email
-          <input type="email" name="email" required autocomplete="email">
-        </label>
-        <label>
-          Business name
-          <input type="text" name="business" required>
-        </label>
-        <label>
-          What you run
-          <select name="type" required>
-            <option value="">Choose one</option>
-            <option>Restaurant</option>
-            <option>Cafe</option>
-            <option>Inn or B&amp;B</option>
-            <option>Small hotel</option>
-            <option>Something else in hospitality</option>
-          </select>
-        </label>
-        <label class="full">
-          What feels stuck
-          <textarea name="note" rows="4" placeholder="Empty weeknights, a quiet Google listing, reviews you never have time to answer…"></textarea>
-        </label>
-        <button class="button" type="submit">Request a call</button>
-        <p id="form-note" class="form-note" role="status" hidden>Thanks. We will write back within one business day to set a time.</p>
-      </form>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p class="logo">Porchlight</p>
-    <p>Marketing for independent restaurants, cafes, inns, and small hotels.</p>
-    <p><a href="mailto:hello@porchlight.example">hello@porchlight.example</a></p>
-  </footer>
-
-  <script>
-    const preloader = document.querySelector("#preloader");
-
-    const hidePreloader = () => {
-      if (preloader.classList.contains("is-hidden")) return;
-      preloader.classList.add("is-hidden");
-      document.body.classList.remove("preloader-active");
-      preloader.addEventListener("transitionend", () => preloader.remove(), { once: true });
-    };
-
-    window.setTimeout(hidePreloader, 2000);
-
-    const toggle = document.querySelector(".menu-toggle");
-    const nav = document.querySelector(".site-nav");
-    toggle.addEventListener("click", () => {
-      const open = nav.classList.toggle("open");
-      toggle.setAttribute("aria-expanded", String(open));
-      toggle.textContent = open ? "Close" : "Menu";
-    });
-    nav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        nav.classList.remove("open");
-        toggle.setAttribute("aria-expanded", "false");
-        toggle.textContent = "Menu";
-      });
-    });
-
-    const form = document.querySelector("#inquiry");
-    const note = document.querySelector("#form-note");
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
-      form.reset();
-      note.hidden = false;
-    });
-  </script>
-</body>
+        <div class="hero-base" aria-hidden="true">
+          <span class="base-line"></span>
+          <span class="base-square"></span>
+          <span class="base-line base-line-short"></span>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
