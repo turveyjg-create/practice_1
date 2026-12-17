@@ -1,0 +1,51 @@
+
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sb
+import seaborn as sns
+import xgboost as xgb
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler
+from sklearn.linear_model import LogisticRegression
+from sklearn.svm import SVC
+from sklearn.metrics import ConfusionMatrixDisplay
+from xgboost import XGBClassifier
+from sklearn import metrics
+from pyexpat import features
+
+
+import warnings
+warnings.filterwarnings('ignore')
+df = pd.read_csv('NVidia_stock_history.csv')
+
+splitted = df['Date'].str.split('/', expand=True)
+
+df['day'] = splitted[1].astype('int')
+df['month'] = splitted[0].astype('int')
+df['year'] = splitted[2].astype('int')
+df['is_quarter_end'] = np.where(df['month']%3==0,1,0)
+
+df['open-close']  = df['Open'] - df['Close']
+df['low-high']  = df['Low'] - df['High']
+df['target'] = np.where(df['Close'].shift(-1) > df['Close'], 1, 0)
+
+features = df[['open-close', 'low-high', 'is_quarter_end']]
+target = df['target']
+scaler = StandardScaler()
+features = scaler.fit_transform(features)
+X_train, X_valid, Y_train, Y_valid = train_test_split(features, target, test_size=0.1, random_state=2022)
+print(f'Training and Validation samples: {X_train.shape}, {X_valid.shape}')
+
+models = [LogisticRegression(), SVC(
+  kernel='poly', probability=True), XGBClassifier()]
+for i in range(3):
+  models[i].fit(X_train, Y_train)
+
+
+ConfusionMatrixDisplay.from_estimator(models[0], X_valid, Y_valid)
+plt.show()
+
+
+
+
